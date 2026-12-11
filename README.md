@@ -26,9 +26,3 @@ This repository contains the systems analysis, modeling, and architecture work f
 ### Deployment / Network Topology Diagram
 ![Deployment Diagram](deployment-diyagram.png)
 ```[cite: 1, 2, 3, 4, 5, 6, 7, 12, 13]
-
-3. Sağ üstteki **Commit changes...** butonuna basıp onayla.
-* **Doğrulama:** Ana sayfaya döndüğünde hem depo başlığının hem de `README.md` en üst başlığının güncellenmiş göründüğünü doğrularsın.
-
-Başlığın tam olarak ne olmasını istersen (örneğin Türkçe mi kalsın, yoksa daha kısa bir isim mi olsun) söylersen ona göre de uyarlayabilirim.
-İstersen altına proje kapsamı, kullanıcı rolleri ve veritabanı/normalleştirme (0NF–3NF) özetini de aynı şekilde okuldan bağımsız olarak ekleyelim.
