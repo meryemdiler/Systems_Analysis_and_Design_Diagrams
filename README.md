@@ -5,6 +5,8 @@ Systems Analysis and Design coursework for the SYD online store, focused on came
 This repository contains the systems analysis, modeling, and architecture work for the **SYD Online** e-commerce platform covering cameras, gimbals, 360 cameras, and mobile filming accessories.
 
 ## Diagrams
+### Project Schedule (Gantt Chart)
+![Gantt Chart](Gantt-chart.drawio.png)
 
 ### Use Case Diagram
 ![Use Case Diagram](Use-case-diyagram.png)
@@ -23,9 +25,6 @@ This repository contains the systems analysis, modeling, and architecture work f
 
 ### Deployment / Network Topology Diagram
 ![Deployment Diagram](deployment-diyagram.png)
-
-### Project Schedule (Gantt Chart)
-![Gantt Chart](Gantt-chart.drawio.png)
 ```[cite: 1, 2, 3, 4, 5, 6, 7, 12, 13]
 
 3. Sağ üstteki **Commit changes...** butonuna basıp onayla.
